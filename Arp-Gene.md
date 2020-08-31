@@ -9,6 +9,7 @@ OptionのSettingを選択します。<br/>
 <br/>
 <br/>
 <br/>
+環境設定パネルから、<br/>
 binタブのラジオボタンからppmckを選択、<br/>
 "ppmckc.exe"をリストボックスへDrug&Dropで登録します。<br/>
 <br/>
@@ -20,6 +21,9 @@ binタブのラジオボタンからppmckを選択、<br/>
 <br/>
 <br/>
 <br/>
+環境設定パネルを閉じます。<br/>
+<br/>
+本体パネルの、<br/>
 MML arpeggioのArpeggioロールから、<br/>
 "5313 1313"などを、選択します。<br/>
 <br/>

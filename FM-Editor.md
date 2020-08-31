@@ -9,6 +9,7 @@ fm_editor.exeを起動します。<br/>
 <br/>
 <br/>
 <br/>
+環境設定パネルから、<br/>
 binタブのラジオボタンからPMDを選択、<br/>
 "MC.EXE"をリストボックスへDrug&Dropで登録します。<br/>
 <br/>
@@ -49,6 +50,8 @@ Multiple - overtoneのスライダーを、<br/>
 左右に動かします。<br/>
 <br/>
 倍音による変化を確認するため、再生ボタンを押します。<br/>
-だいたいの流れは、こんな感じです。<br/>
+<br/>
+基本的な手順はこんな感じですが、<br/>
+FM音源は、ここからがとても深いのです。、<br/>
 <br/>
 <img style="border-width:0" src="./image/FM_edt.png" />

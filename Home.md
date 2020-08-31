@@ -2,8 +2,7 @@
 <br/>
 <br/>
 まず必要とするプログラムを、ダウンロードして下さい。<br/>
-<br/>
-<br/>
+
 　<h4>MMLコンパイラ</h4>
 
 　・ppmck / h7 様<br/>
@@ -14,7 +13,6 @@
 <br/>
 　・P.M.D / KAJA 様<br/>
 　　http://www5.airnet.ne.jp/kajapon/<br/>
-<br/>
 
 　<h4>音源プレイヤー</h4>
 
@@ -29,7 +27,6 @@
 <br/>
 　・FMP7 / Guu様<br/>
 　　http://archive.fmp.jp/<br/>
-<br/>
 
 　<h4>ドスプレイヤー</h4>
 

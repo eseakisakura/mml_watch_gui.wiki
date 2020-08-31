@@ -21,9 +21,9 @@ playerタブをクリックします。<br/>
 <br/>
 <br/>
 <br/>
-環境設定を閉じ、<br/>
+環境設定を閉じます。<br/>
 <br/>
-本体パネルのFileからPresetを選択します。<br/>
+本体パネルのメニューにある、FileからPresetを選択します。<br/>
 Preset波形ウィンドウが開きます。<br/>
 <br/>
 pc88タブを選択します。<br/>
@@ -34,12 +34,14 @@ pc88タブを選択します。<br/>
 <br/>
 <br/>
 <br/>
-続けて、Importボタンを押すと、
+続けて、Preset波形ウィンドウのImportボタンを押すと、
 本体にpresetデータが読み込まれます。<br/>
 <br/>
 本体パネルのメニューにある、<br/>
 FM OP windowを、クリックします。<br/>
 Operator windowが開きます。<br/>
+<br/>
+presetデータの波形とエンベロープが表示されます。<br/>
 <br/>
 <img style="border-width:0" src="./image/FM_4op.png" />
 <br/>

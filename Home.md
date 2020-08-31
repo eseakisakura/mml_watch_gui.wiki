@@ -4,6 +4,8 @@
 まず必要とするプログラムを、ダウンロードして下さい。<br/>
 <br/>
 <br/>
+　<h4>MMLコンパイラ</h4>
+
 　・ppmck / h7 様<br/>
 　　http://ppmck.web.fc2.com/ppmck.html<br/>
 <br/>
@@ -13,7 +15,9 @@
 　・P.M.D / KAJA 様<br/>
 　　http://www5.airnet.ne.jp/kajapon/<br/>
 <br/>
-<br/>
+
+　<h4>音源プレイヤー</h4>
+
 　・nsfplay+nsfplug / bbbradsmith 様<br/>
 　　https://github.com/bbbradsmith/nsfplay/releases<br/>
 <br/>
@@ -26,7 +30,9 @@
 　・FMP7 / Guu様<br/>
 　　http://archive.fmp.jp/<br/>
 <br/>
-<br/>
+
+　<h4>ドスプレイヤー</h4>
+
 　・MS-DOS Player for Win32-x64 / TAKEDA toshiya 様<br/>
 　　http://takeda-toshiya.my.coocan.jp/msdos/index.html<br/>
 <br/>

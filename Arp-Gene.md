@@ -1,13 +1,23 @@
-
+<h4><img style="border-width:0" src="./image/AG_icon.png" />Guitar Arpeggio - MML Generator</h4>
+<br/>
+ppmckの場合で説明します。<br/>
 <br/>
 arp_gene.exeを起動します。<br/>
-<br/>
 OptionのSettingを選択します。<br/>
-binタブのラジオボタンからNSDlibを選択、<br/>
-nsc.exeを登録します。<br/>
 <br/>
-playerタブをクリックします。<br/>
-nsfplayer.exeをD&Dで登録します。<br/>
+<img style="border-width:0" src="./image/GUITAR_arp_s.png" />
+<br/>
+<br/>
+<br/>
+binタブのラジオボタンからppmckを選択、<br/>
+"ppmckc.exe"をリストボックスへDrug&Dropで登録します。<br/>
+<br/>
+同じく、playerタブをクリックします。<br/>
+"nsfplayer.exe"をDrug&Dropで登録します。<br/>
+<br/>
+<img style="border-width:0" src="./image/SETTING_mck.png" />
+<img style="border-width:0" src="./image/SETTING_play.png" />
+<br/>
 <br/>
 <br/>
 MML arpeggioのArpeggioロールから、<br/>
@@ -16,6 +26,12 @@ MML arpeggioのArpeggioロールから、<br/>
 Chord selectの、<br/>
 Chordsを"m7"などに変更します。<br/>
 <br/>
-MML arpeggioにある再生ボタンを押します。<br/>
+MML arpeggioにあるTrack keaderを、<br/>
+"ppmck"へ変更します。<br/>
+<br/>
+再生ボタンを押します。<br/>
 これで音が出れば、環境設定が上手くいってます。<br/>
+<br/>
+<img style="border-width:0" src="./image/GUITAR_arp.png" />
+<br/>
 <br/>

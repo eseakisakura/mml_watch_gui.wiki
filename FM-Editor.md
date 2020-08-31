@@ -1,30 +1,54 @@
-
+<h4><img style="border-width:0" src="./image/FE_icon.png" /> FM Synthesis Chip - Tone Editor</h4>
+<br/>
+PMDの場合で説明します。<br/>
 <br/>
 fm_editor.exeを起動します。<br/>
+本体パネルのOptionからSettingを選択します。<br/>
 <br/>
-binタブのラジオボタンでNSDlibを選択し、<br/>
-nsc.exeを登録します。<br/>
-(mml_watch.exeで環境設定が入力済みなら、<br/>
-既にリストへパスが登録されています。)<br/>
+<img style="border-width:0" src="./image/FM_edt_s.png" />
+<br/>
+<br/>
+<br/>
+binタブのラジオボタンからPMDを選択、<br/>
+"MC.EXE"をリストボックスへDrug&Dropで登録します。<br/>
 <br/>
 playerタブをクリックします。<br/>
-nsfplay.exeをD&Dで、登録します。<br/>
+"FMPMD.exe"をDrug&Dropで登録します。<br/>
 <br/>
-FM OSCのvrc7 2opが選択されているのを、<br/>
-確認します。<br/>
+<img style="border-width:0" src="./image/SETTING_pmd.png" />
+<img style="border-width:0" src="./image/SETTING_fpd.png" />
 <br/>
-FileからPresetを選択します。<br/>
-vrc7タブを選択します。<br/>
-リストボックス内の@001などをクリックします。<br/>
+<br/>
+<br/>
+環境設定を閉じ、<br/>
+<br/>
+本体パネルのFileからPresetを選択します。<br/>
+Preset波形ウィンドウが開きます。<br/>
+<br/>
+pc88タブを選択します。<br/>
+リストボックス内の@000などをクリックします。<br/>
 これで、音が出れば環境設定がうまくいってます。<br/>
 <br/>
-メインウィンドウのFM OP windowをクリックします。<br/>
+<img  style="border-width:0" src="./image/FM_preset.png" />
 <br/>
-Preset波形のImportボタンを押します。<br/>
-すると、Preset音色が、FMeditorへ読み込まれます。<br/>
 <br/>
-メインウィンドウの各種スライダーで、音色を編集します。<br/>
-FM OSCにある、再生ボタンを押すと、<br/>
-編集した音が再生されます。<br/>
 <br/>
-
+続けて、Importボタンを押すと、
+本体にpresetデータが読み込まれます。<br/>
+<br/>
+本体パネルのメニューにある、<br/>
+FM OP windowを、クリックします。<br/>
+Operator windowが開きます。<br/>
+<br/>
+<img style="border-width:0" src="./image/FM_4op.png" />
+<br/>
+<br/>
+<br/>
+本体パネルの、Frequency Modulationにある、<br/>
+Multiple - overtoneのスライダーを、<br/>
+左右に動かします。<br/>
+<br/>
+倍音による変化を確認するため、再生ボタンを押します。<br/>
+だいたいの流れは、こんな感じです。<br/>
+<br/>
+<img style="border-width:0" src="./image/FM_edt.png" />

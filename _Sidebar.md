@@ -2,4 +2,4 @@
 
 <h4><a href="./Fm_Editor"><img alt="FE_icon" style="border-width:0" src="./image/FE_icon.png" /> FM Synthesis Chip - Tone Editor</a></h4>
 
-<h4><a href="./Arp_Generator"><img alt="AG_icon" style="border-width:0" src="./image/AG_icon.png" />Guitar Arpeggio - MML Generator</a></h4>
+<h4><a href="./Arp_Gene"><img alt="AG_icon" style="border-width:0" src="./image/AG_icon.png" />Guitar Arpeggio - MML Generator</a></h4>

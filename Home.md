@@ -1,5 +1,36 @@
 ■□クイックリファレンス □■
 <br/>
+<br/>
+まず必要となるプログラムを、ダウンロードして下さい。<br/>
+<br/>
+<br/>
+　・ppmck / h7 様<br/>
+　　http://ppmck.web.fc2.com/ppmck.html<br/>
+<br/>
+　・NSDlib / Ｓ．Ｗ．様<br/>
+　　http://shaw.la.coocan.jp/nsdl/<br/>
+<br/>
+　・P.M.D / KAJA 様<br/>
+　　http://www5.airnet.ne.jp/kajapon/<br/>
+<br/>
+<br/>
+　・nsfplay+nsfplug / bbbradsmith 様<br/>
+　　https://github.com/bbbradsmith/nsfplay/releases<br/>
+<br/>
+　・Winamp-plugin NEZplug++ / OffGao 様<br/>
+　　http://offgao.net/program/nezplug++.html<br/>
+<br/>
+　・FMPMD2000 / Ｃ６０ 様<br/>
+　　http://c60.la.coocan.jp/index.html<br/>
+<br/>
+　・FMP7 / Guu様<br/>
+　　http://archive.fmp.jp/<br/>
+<br/>
+<br/>
+　・MS-DOS Player for Win32-x64 / TAKEDA toshiya 様<br/>
+　　http://takeda-toshiya.my.coocan.jp/msdos/index.html<br/>
+<br/>
+<br/>
 <h4><a href="./Mml-Watch"><img style="border-width:0" src="./image/MW_icon.png" /> Mml Watch GUI</a></h4>
 <h4><a href="./Fm-Editor"><img style="border-width:0" src="./image/FE_icon.png" /> FM Synthesis Chip - Tone Editor</a></h4>
 <h4><a href="./Arp-Gene"><img style="border-width:0" src="./image/AG_icon.png" />Guitar Arpeggio - MML Generator</a></h4>

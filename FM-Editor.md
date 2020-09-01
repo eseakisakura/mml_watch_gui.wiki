@@ -41,7 +41,7 @@ pc88タブを選択します。<br/>
 FM OP windowを、クリックします。<br/>
 Operator windowが開きます。<br/>
 <br/>
-presetデータの波形とエンベロープが表示されます。<br/>
+インポートした波形とエンベロープが表示されます。<br/>
 <br/>
 <img style="border-width:0" src="./image/FM_4op.png" />
 <br/>
@@ -51,7 +51,7 @@ presetデータの波形とエンベロープが表示されます。<br/>
 Multiple - overtoneのスライダーを、<br/>
 左右に動かします。<br/>
 <br/>
-倍音による変化を確認するため、都度、再生ボタンを押します。<br/>
+都度、倍音による変化を確認するため、再生ボタンを押します。<br/>
 基本的な手順はこんな感じです。(ここからは、音色沼の可能性、、、)<br/>
 <br/>
 <img style="border-width:0" src="./image/FM_edt.png" />

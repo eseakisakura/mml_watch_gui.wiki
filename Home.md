@@ -21,6 +21,9 @@
 　・Winamp-plugin NEZplug++ / OffGao 様<br/>
 　　http://offgao.net/program/nezplug++.html<br/>
 <br/>
+　・Winamp - FMP/PMD input plugin / Ru^3 Honpo様<br/>
+　　http://www.vesta.dti.ne.jp/tsato/soft_sound.html<br/>
+<br/>
 　・FMPMD2000 / Ｃ６０ 様<br/>
 　　http://c60.la.coocan.jp/index.html<br/>
 <br/>

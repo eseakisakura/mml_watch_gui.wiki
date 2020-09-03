@@ -12,7 +12,7 @@ Optionの環境設定を選択します。<br/>
 環境設定パネルを開き、<br/>
 <br/>
 binタブのラジオボタンからNSDlibを選択、<br/>
-"nsc.exe"を、リストボックスにDrug&Dropで登録します。<br/>
+binフォルダにある"nsc.exe"を、リストボックスにDrug&Dropで登録します。<br/>
 <br/>
 同じく、playerタブをクリックします。<br/>
 "nsfplayer.exe"をDrug&Dropで登録します。<br/>

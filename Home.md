@@ -10,7 +10,7 @@
 　・NSDlib / Ｓ．Ｗ．様<br/>
 　　http://shaw.la.coocan.jp/nsdl/<br/>
 <br/>
-　・P.M.D / KAJA 様<br/>
+　・P.M.D Ver.4.8s & PMD98用 Preset FM音色セット / KAJA 様<br/>
 　　http://www5.airnet.ne.jp/kajapon/<br/>
 
 　<h4>音源プレイヤー</h4>

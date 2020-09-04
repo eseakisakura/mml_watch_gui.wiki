@@ -11,7 +11,8 @@ OptionのSettingを選択します。<br/>
 <br/>
 環境設定パネルから、<br/>
 binタブのラジオボタンからppmckを選択、<br/>
-binフォルダにある"ppmckc.exe"をリストボックスへDrug&Dropで登録します。<br/>
+ppmckのbinフォルダにある、
+"ppmckc.exe"をリストボックスへDrug&Dropで登録します。<br/>
 <br/>
 同じく、playerタブをクリックします。<br/>
 "nsfplayer.exe"をDrug&Dropで登録します。<br/>

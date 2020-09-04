@@ -25,12 +25,13 @@ playerタブをクリックします。<br/>
 <br/>
 本体パネルのメニューにある、FileからPresetを選択します。<br/>
 Preset波形ウィンドウが開きます。<br/>
-<br/>
+
+<h5>(PC88.mml,X68ED.mml,EFFEC.mml が、MC.EXEと同じフォルダないし、<br/>
+mml_watch_GUIのscript - presetフォルダにあれば、<br/>
+起動時、presetデータを読み込みます。)</h5>
+
 pc88タブを選択します。<br/>
-
-<h5>(PC88.MMLなどがMC.EXEと同じフォルダないし、<br/>
-mml_watch_GUIのscript - presetフォルダにあれば、データを読み込みます。)</h5>
-
+<br/>
 リストボックス内の@000などをクリックします。<br/>
 これで、音が出れば環境設定がうまくいってます。<br/>
 <br/>

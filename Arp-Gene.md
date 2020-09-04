@@ -11,7 +11,7 @@ OptionのSettingを選択します。<br/>
 <br/>
 環境設定パネルから、<br/>
 binタブのラジオボタンからppmckを選択、<br/>
-ppmckのbinフォルダにある、
+ppmckのbinフォルダにある、<br/>
 "ppmckc.exe"をリストボックスへDrug&Dropで登録します。<br/>
 <br/>
 同じく、playerタブをクリックします。<br/>

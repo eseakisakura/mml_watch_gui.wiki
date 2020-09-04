@@ -26,7 +26,7 @@ playerタブをクリックします。<br/>
 本体パネルのメニューにある、FileからPresetを選択します。<br/>
 Preset波形ウィンドウが開きます。<br/>
 
-<h5>(PC88.mml,X68ED.mml,EFFEC.mml が、MC.EXEと同じフォルダないし、<br/>
+<h5>(PC88.mml,X68ED.mml,EFFEC.mml が、MC.EXEと同じフォルダないしは、<br/>
 mml_watch_GUIのscript - presetフォルダにあれば、<br/>
 起動時、presetデータを読み込みます。)</h5>
 

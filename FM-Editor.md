@@ -26,7 +26,8 @@ fm_editor.exeを起動します。<br/>
 本体パネルのメニューにある、FileからPresetを選択します。<br/>
 Preset波形ウィンドウが開きます。<br/>
 
-<h5>(PC88.mml,X68ED.mml,EFFEC.mml が、MC.EXEと同じフォルダ<br/>
+<h5>(※PMD98用 Preset FM音色セットである、<br/>
+PC88.mml,X68ED.mml,EFFEC.mml が、MC.EXEと同じフォルダ<br/>
 ないしは、mml_watch_GUI以下のscript - presetフォルダにあれば、<br/>
 起動時、presetデータを読み込みます。)</h5>
 

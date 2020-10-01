@@ -1,6 +1,6 @@
 <h4><img style="border-width:0" src="./image/AG_icon.png" />Guitar Arpeggio - MML Generator</h4>
-<br/>
-ppmckの場合で説明します。<br/>
+
+(ppmckの場合で説明しています。)<br/>
 <br/>
 arp_gene.exeを起動します。<br/>
 OptionのSettingを選択します。<br/>

@@ -10,10 +10,10 @@ fm_editor.exeを起動します。<br/>
 <br/>
 <br/>
 環境設定パネルから、<br/>
-binタブのラジオボタンからPMDを選択、<br/>
+<strong>binタブ</strong>のラジオボタンからPMDを選択、<br/>
 "MC.EXE"をリストボックスへDrug&Dropで登録します。<br/>
 <br/>
-playerタブをクリックします。<br/>
+<strong>playerタブ</strong>をクリックします。<br/>
 "FMPMD.exe"をDrug&Dropで登録します。<br/>
 <br/>
 <img style="border-width:0" src="./image/SETTING_pmd.png" />

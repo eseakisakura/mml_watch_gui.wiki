@@ -1,6 +1,5 @@
 <h4><img style="border-width:0" src="./image/MW_icon.png" /> Mml Watch GUI</h4>
-<br/>
-NSDlibの場合で説明します。<br/>
+(NSDlibの場合で説明しています。)<br/>
 <br/>
 mml_watch.exeを起動します。<br/>
 Optionの環境設定を選択します。<br/>
@@ -11,14 +10,14 @@ Optionの環境設定を選択します。<br/>
 <br/>
 環境設定パネルを開き、<br/>
 <br/>
-binタブのラジオボタンからNSDlibを選択、<br/>
+<strong>binタブ</strong>のラジオボタンからNSDlibを選択、<br/>
 NSDlibのbinフォルダにある、<br/>
 "nsc.exe"を、リストボックスにDrug&Dropで登録します。<br/>
 <br/>
-同じく、playerタブをクリックします。<br/>
+同じく、<strong>playerタブ</strong>をクリックします。<br/>
 "nsfplayer.exe"をDrug&Dropで登録します。<br/>
 <br/>
-同じく、editorタブをクリックします。<br/>
+同じく、<strong>editorタブ</strong>をクリックします。<br/>
 "Mery.exe"などをDrug&Dropで登録します。<br/>
 <br/>
 <img style="border-width:0" src="./image/SETTING_nsd.png" />

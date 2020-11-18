@@ -11,8 +11,6 @@ ppmck,NSDlib,PMD(全て落とさなくても一つだけでも動きます、、
 それぞれプログラムパスを登録することで、<br/>
 各種機能が使えるようになっています。<br/>
 
-<br/>
-
 　<h4>MMLコンパイラ</h4>
 
 　・ppmck / h7 様<br/>
@@ -25,7 +23,7 @@ ppmck,NSDlib,PMD(全て落とさなくても一つだけでも動きます、、
 　　http://www5.airnet.ne.jp/kajapon/<br/>
 
 　<h4>音源プレイヤー</h4>
-　-- nsf --
+　-- ppmck,NSDlib --<br/>
 <br/>
 　・nsfplay+nsfplug / bbbradsmith 様<br/>
 　　https://github.com/bbbradsmith/nsfplay/releases<br/>
@@ -36,7 +34,7 @@ ppmck,NSDlib,PMD(全て落とさなくても一つだけでも動きます、、
 　・Winamp-plugin NEZplug++ / OffGao 様<br/>
 　　http://offgao.net/program/nezplug++.html<br/>
 <br/>
-　-- PMD --
+　-- PMD --<br/>
 <br/>
 　・Winamp - FMP/PMD input plugin / RuRuRu 様<br/>
 　　http://www.vesta.dti.ne.jp/tsato/soft_sound.html<br/>
@@ -48,7 +46,8 @@ ppmck,NSDlib,PMD(全て落とさなくても一つだけでも動きます、、
 　　http://archive.fmp.jp/<br/>
 
 　<h4>ドスプレイヤー</h4>
-
+　-- PMDの64bit環境対応のため --<br/>
+<br/>
 　・MS-DOS Player for Win32-x64 / TAKEDA toshiya 様<br/>
 　　http://takeda-toshiya.my.coocan.jp/msdos/index.html<br/>
 <br/>

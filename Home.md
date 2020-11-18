@@ -1,10 +1,15 @@
 　■□クイックリファレンス □■<br/>
 <br/>
 Mml Watch GUIは、<br/>
-チップチューン音楽をつくるためのユーティリティです。<br/>
+MMLでチップチューン音楽をつくるためのフロントエンドです。<br/>
 <br/>
-このため必要となる、各プログラムをダウンロードする必要があります。<br/>
-それぞれのプログラムのパスを登録することで、各種機能が使えるようになっています。<br/>
+このため必要となる、mmlコンパイラ<br/>
+(ppmck,NSDlib,PMD、全て落とさなくても一つだけでも動きます、、)<br/>
+及び、各種音源プレイヤーをダウンロードして下さい。<br/>
+<br/>
+それぞれのプログラムパスを登録することで、<br/>
+各種機能が使えるようになっています。<br/>
+
 <br/>
 
 　<h4>MMLコンパイラ</h4>
@@ -19,17 +24,23 @@ Mml Watch GUIは、<br/>
 　　http://www5.airnet.ne.jp/kajapon/<br/>
 
 　<h4>音源プレイヤー</h4>
-
+　-- nsf --
+<br/>
 　・nsfplay+nsfplug / bbbradsmith 様<br/>
 　　https://github.com/bbbradsmith/nsfplay/releases<br/>
+<br/>
+　・foobar2000 v1.1 - NSF input / RuRuRu 様<br/>
+　　http://www.vesta.dti.ne.jp/tsato/soft_fb2k.html<br/>
 <br/>
 　・Winamp-plugin NEZplug++ / OffGao 様<br/>
 　　http://offgao.net/program/nezplug++.html<br/>
 <br/>
+　-- PMD --
+<br/>
 　・Winamp - FMP/PMD input plugin / RuRuRu 様<br/>
 　　http://www.vesta.dti.ne.jp/tsato/soft_sound.html<br/>
 <br/>
-　・FMPMD2000 / Ｃ６０ 様<br/>
+　・FMPMD2000 & PMDWin.dll / Ｃ６０ 様<br/>
 　　http://c60.la.coocan.jp/index.html<br/>
 <br/>
 　・FMP7 / Guu様<br/>

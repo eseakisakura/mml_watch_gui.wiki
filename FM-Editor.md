@@ -60,6 +60,6 @@ Multiple - overtoneのスライダーを、<br/>
 <br/>
 都度、倍音による変化を確認するため、再生ボタンを押します。<br/>
 基本的な手順は、この流れの繰り返しです。<br/>
-(音色沼の可能性はあります、、)<br/>
+(使い倒すと、音色沼の可能性はあります、、)<br/>
 <br/>
 <img style="border-width:0" src="./image/FM_edt.png" />

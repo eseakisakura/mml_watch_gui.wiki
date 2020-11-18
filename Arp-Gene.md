@@ -25,13 +25,13 @@ ppmckのbinフォルダにある、<br/>
 環境設定パネルを閉じます。<br/>
 <br/>
 本体パネルの、<br/>
-MML arpeggioのArpeggioロールから、<br/>
+MML arpeggioの<strong>Arpeggioロール</strong>から、<br/>
 "5313 1313"などを、選択します。<br/>
 <br/>
 Chord selectの、<br/>
-Chordsを"m7"などに変更します。<br/>
+<strong>Chords</strong>を"m7"などに変更します。<br/>
 <br/>
-MML arpeggioにあるTrack keaderを、<br/>
+MML arpeggioにある<strong>Track keader</strong>を、<br/>
 "ppmck"へ変更します。<br/>
 <br/>
 再生ボタンを押します。<br/>

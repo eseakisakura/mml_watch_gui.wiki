@@ -3,11 +3,11 @@
 Mml Watch GUIは、<br/>
 MMLでチップチューン音楽をつくるためのフロントエンドです。<br/>
 <br/>
-このため必要となる、mmlコンパイラ<br/>
+このため、必要となるmmlコンパイラ、<br/>
 (ppmck,NSDlib,PMD、全て落とさなくても一つだけでも動きます、、)<br/>
 及び、各種音源プレイヤーをダウンロードして下さい。<br/>
 <br/>
-それぞれのプログラムパスを登録することで、<br/>
+それぞれプログラムパスを登録することで、<br/>
 各種機能が使えるようになっています。<br/>
 
 <br/>
@@ -20,7 +20,7 @@ MMLでチップチューン音楽をつくるためのフロントエンドで�
 　・NSDlib / Ｓ．Ｗ．様<br/>
 　　http://shaw.la.coocan.jp/nsdl/<br/>
 <br/>
-　・P.M.D Ver.4.8s以上 & PMD98用 Preset FM音色セット / KAJA 様<br/>
+　・P.M.D Ver.4.8s以上 & ・PMD98用 Preset FM音色セット / KAJA 様<br/>
 　　http://www5.airnet.ne.jp/kajapon/<br/>
 
 　<h4>音源プレイヤー</h4>
@@ -40,7 +40,7 @@ MMLでチップチューン音楽をつくるためのフロントエンドで�
 　・Winamp - FMP/PMD input plugin / RuRuRu 様<br/>
 　　http://www.vesta.dti.ne.jp/tsato/soft_sound.html<br/>
 <br/>
-　・FMPMD2000 & PMDWin.dll / Ｃ６０ 様<br/>
+　・FMPMD2000 & ・PMDWin.dll / Ｃ６０ 様<br/>
 　　http://c60.la.coocan.jp/index.html<br/>
 <br/>
 　・FMP7 / Guu様<br/>

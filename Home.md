@@ -52,7 +52,7 @@ ppmck,NSDlib,PMD(全て落とさなくても一つだけでも動きます、、
 　　http://takeda-toshiya.my.coocan.jp/msdos/index.html<br/>
 
 　<h4>ヘルプ表示</h4>
-　-- 構造化エディタ --<br/>
+　-- 各quick help表示のため --<br/>
 <br/>
 　・構造化エディタ sted / 松崎 暁 様<br/>
 　　https://www.vector.co.jp/soft/win95/writing/se058548.html<br/>

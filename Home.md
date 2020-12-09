@@ -50,6 +50,12 @@ ppmck,NSDlib,PMD(全て落とさなくても一つだけでも動きます、、
 <br/>
 　・MS-DOS Player for Win32-x64 / TAKEDA toshiya 様<br/>
 　　http://takeda-toshiya.my.coocan.jp/msdos/index.html<br/>
+
+　<h4>ヘルプ表示</h4>
+　-- 構造化エディタ --<br/>
+<br/>
+　・構造化エディタ sted / 松崎 暁 様<br/>
+　　https://www.vector.co.jp/soft/win95/writing/se058548.html<br/>
 <br/>
 <br/>
 <h4><a href="./Mml-Watch"><img style="border-width:0" src="./image/MW_icon.png" /> Mml Watch GUI</a></h4>

@@ -20,7 +20,7 @@ NSDlibのbinフォルダにある、<br/>
 <br/>
 同じく、<strong>editorタブ</strong>をクリックします。<br/>
 "Mery.exe"などをDrug&Dropで登録します。<br/>
-(構造化エディタ"Sted.exe"もエディタ登録しておくと、<br/>
+(構造化エディタ"Sted.exe"をエディタ登録すると、<br/>
 QuickHelp使用時、優先して起動します。)<br/>
 <br/>
 <img style="border-width:0" src="./image/SETTING_nsd.png" />

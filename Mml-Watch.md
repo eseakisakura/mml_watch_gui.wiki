@@ -1,6 +1,6 @@
 <h4><img style="border-width:0" src="./image/MW_icon.png" /> Mml Watch GUI</h4>
 
-(NSDlibの場合で説明しています。)<br/>
+(NSDlibのケースで説明します。)<br/>
 <br/>
 mml_watch.exeを起動します。<br/>
 Optionの環境設定を選択します。<br/>

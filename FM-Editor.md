@@ -1,6 +1,6 @@
 <h4><img style="border-width:0" src="./image/FE_icon.png" /> FM Synthesis Chip - Tone Editor</h4>
 
-(PMDの場合で説明しています。)<br/>
+(PMDのケースで説明します。)<br/>
 <br/>
 fm_editor.exeを起動します。<br/>
 本体パネルのOptionからSettingを選択します。<br/>

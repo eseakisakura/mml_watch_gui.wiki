@@ -9,7 +9,7 @@ ppmck,NSDlib,PMD(全て落とさなくても一つだけでも動きます、、
 (nsfplay,winamp,foobar2000,FMPMD2000,FMP7は検証済みです。)<br/>
 <br/>
 それぞれのプログラムパスを登録することで、<br/>
-各種機能が使えるようになっています。<br/>
+各種機能を使うことができるようになっています。<br/>
 
 　<h4>MMLコンパイラ</h4>
 
@@ -22,7 +22,7 @@ ppmck,NSDlib,PMD(全て落とさなくても一つだけでも動きます、、
 　・P.M.D Ver.4.8s以上 & ・PMD98用 Preset FM音色セット / KAJA 様<br/>
 　　http://www5.airnet.ne.jp/kajapon/<br/>
 
-　<h4>音源プレイヤー</h4>
+　<h4>推奨音源プレイヤー</h4>
 　-- ppmck,NSDlib --<br/>
 <br/>
 　・nsfplay+nsfplug / bbbradsmith 様<br/>

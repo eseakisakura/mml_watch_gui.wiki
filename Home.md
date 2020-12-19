@@ -28,22 +28,22 @@ ppmck,NSDlib,PMD(全て落とさなくても一つだけでも動きます、、
 　・nsfplay+nsfplug / bbbradsmith 様<br/>
 　　https://github.com/bbbradsmith/nsfplay/releases<br/>
 <br/>
-　・foobar2000 v1.1 - NSF input / RuRuRu 様<br/>
-　　http://www.vesta.dti.ne.jp/tsato/soft_fb2k.html<br/>
-<br/>
 　・Winamp-plugin NEZplug++ / OffGao 様<br/>
 　　http://offgao.net/program/nezplug++.html<br/>
 <br/>
-　-- PMD --<br/>
+　・foobar2000 v1.1 - NSF input / RuRuRu 様<br/>
+　　http://www.vesta.dti.ne.jp/tsato/soft_fb2k.html<br/>
 <br/>
-　・Winamp - FMP/PMD input plugin / RuRuRu 様<br/>
-　　http://www.vesta.dti.ne.jp/tsato/soft_sound.html<br/>
+　-- PMD --<br/>
 <br/>
 　・FMPMD2000 & ・PMDWin.dll / Ｃ６０ 様<br/>
 　　http://c60.la.coocan.jp/index.html<br/>
 <br/>
 　・FMP7 / Guu様<br/>
 　　http://archive.fmp.jp/<br/>
+<br/>
+　・Winamp - FMP/PMD input plugin / RuRuRu 様<br/>
+　　http://www.vesta.dti.ne.jp/tsato/soft_sound.html<br/>
 
 　<h4>ドスプレイヤー</h4>
 　-- PMDの64bit環境対応のため --<br/>
